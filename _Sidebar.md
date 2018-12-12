@@ -1,3 +1,3 @@
 # [Home](Home)
-# Physics
+# [Physics](Physics)
 ## 匀速圆周运动
