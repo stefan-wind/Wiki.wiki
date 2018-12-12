@@ -1,2 +1,5 @@
 # [Home](Home)
+# [Graphics](Graphics)
 # [Physics](Physics)
+# [AI](AI)
+# [Math](math)
