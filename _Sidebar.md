@@ -1,2 +1,2 @@
 # [Home](Home)
-# [Physics](/Physics)
+# [Physics](Physics)
